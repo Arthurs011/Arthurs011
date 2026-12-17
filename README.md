@@ -1,39 +1,60 @@
-# Hi, I'm Harsh Kaithwas 👋
+<div align="center">
+  <img src="assets/github_hero_banner.png" alt="Harsh Kaithwas" width="100%" />
+  <br /><br />
+  <a href="https://www.linkedin.com/in/harsh-kaithwas09/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:harsh2005k@gmail.com"><img src="https://img.shields.io/badge/Email-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Arthurs011?tab=repositories"><img src="https://img.shields.io/badge/Repositories-10_Public-10B981?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+</div>
 
-**B.E. Computer Science & Engineering (Data Science) '27** • **AI, Security & Full-Stack Builder**  
-Building end-to-end, test-backed systems in **Python, FastAPI, DuckDB, Machine Learning, React & TypeScript**.
+<br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-harsh--kaithwas09-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-kaithwas09/)
-[![Email](https://img.shields.io/badge/Email-harsh2005k%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:harsh2005k@gmail.com)
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,react,nextjs,postgres,sqlite,docker,azure,git,linux&theme=dark" alt="Tech Stack" />
+</div>
 
----
+<br />
 
-### 🚀 Featured Systems
+### Selected Builds
 
-| Project | What It Does | Core Stack |
-|---|---|---|
-| **[DataInvestigator](https://github.com/Arthurs011/DataInvestigator)** | Autonomous CSV & causal investigation engine backing every anomaly with DuckDB SQL proof & OLS/bootstrap validation (40 tests) | `Python` `DuckDB` `Statsmodels` `NetworkX` `Docker` |
-| **[RAVEN](https://github.com/Arthurs011/raven)** | Offline deterministic runtime behavior analyzer & attack-chain detector using Linux process graphs & 4-tier correlation (57 tests, F1 = 1.0) | `Python` `FastAPI` `SSE` `YAML DSL` `SQLite/Postgres` |
-| **[VerifAudit](https://github.com/Arthurs011/verifaudit)** | Neurosymbolic Python security auditor combining AST taint analysis, LLM reasoning, sandbox regression tests & deterministic auto-patching (177 tests) | `Python` `FastAPI` `Next.js` `AST` `Docker` |
-| **[StatLearn AI](https://github.com/Arthurs011/statlearn-ai)** | Smart India Hackathon 2026 competency diagnostics, gap radar & LLM PDF-to-MCQ platform for MoSPI / NSSTA officers | `FastAPI` `React 19` `TypeScript` `PostgreSQL` |
-| **[Adaptive-SWE](https://github.com/Arthurs011/adaptive-swe)** | Autonomous software bug repair prototype combining ARISE-style AST repo graphs with persistent vector repair memory | `FastAPI` `Next.js` `NetworkX` `Monaco` `Docker` |
-| **[NetDesk](https://github.com/Arthurs011/NetDesk)** | Encrypted LAN remote desktop in Python with PBKDF2/HMAC-SHA256 handshake, Fernet framing, delta video & UDP voice | `Python` `OpenCV` `Sockets` `Cryptography` |
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Arthurs011/DataInvestigator">
+        <img src="assets/featured_datainvestigator.png" alt="DataInvestigator" width="100%" />
+      </a>
+      <br />
+      <sub><b>DataInvestigator</b> — CSV anomaly &amp; causal engine with rerunnable DuckDB SQL proof</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Arthurs011/verifaudit">
+        <img src="assets/featured_verifaudit.png" alt="VerifAudit" width="100%" />
+      </a>
+      <br />
+      <sub><b>VerifAudit</b> — AST taint + LLM triage + sandboxed exploit verification &amp; patching</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Arthurs011/raven">
+        <img src="assets/featured_raven.png" alt="RAVEN" width="100%" />
+      </a>
+      <br />
+      <sub><b>RAVEN</b> — Deterministic Linux process provenance graph &amp; attack-chain detector</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Arthurs011/statlearn-ai">
+        <img src="assets/featured_statlearn_ai.png" alt="StatLearn AI" width="100%" />
+      </a>
+      <br />
+      <sub><b>StatLearn AI</b> — Competency gap diagnostics &amp; PDF-to-MCQ platform (SIH 2026)</sub>
+    </td>
+  </tr>
+</table>
 
----
+<br />
 
-### 🛠️ Tech Stack
-- **Languages:** Python, TypeScript, JavaScript, SQL
-- **Backend & Data:** FastAPI, SQLAlchemy, DuckDB, Pandas, Scikit-Learn, Statsmodels, NetworkX, PostgreSQL, SQLite
-- **Frontend:** React, Next.js, Tailwind CSS, Recharts
-- **Tooling & Security:** Docker, Pytest, Vitest, Git, GitHub Actions, AST Static Analysis
+### Experience
 
----
-
-### 🌱 Experience & Simulations
-- **AI Azure Intern** · *Microsoft Initiative via Edunet Foundation & AICTE (May – Jun 2025)*
-- **Virtual Intern — AI & Data Analytics (Green Skills)** · *AICTE, Shell India & Edunet Foundation (Apr 2025)*
-- **Data Analytics Job Simulation** · *Deloitte Australia via Forage (Mar 2025)*
-
----
-
-📫 **Open to Internships** (AI/ML, Data Science, Python Backend, Full-Stack — Pune, Mumbai, Bengaluru, or Remote).
+- **AI Azure Intern** · *Microsoft Initiative via Edunet Foundation &amp; AICTE* (`May – Jun 2025`)
+- **Virtual Intern, AI &amp; Data Analytics (Green Skills)** · *AICTE, Shell India &amp; Edunet Foundation* (`Apr 2025`)
+- **Data Analytics Job Simulation** · *Deloitte Australia via Forage* (`Mar 2025`)
