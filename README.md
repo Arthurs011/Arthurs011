@@ -30,7 +30,8 @@ Building end-to-end, test-backed systems in **Python, FastAPI, DuckDB, Machine L
 ---
 
 ### 🌱 Experience & Simulations
-- **Virtual Intern — AI & Data Analytics (Green Skills)** · *AICTE, Shell India & Edunet Foundation (Sept 2026)*
+- **AI Azure Intern** · *Microsoft Initiative via Edunet Foundation & AICTE (May – Jun 2025)*
+- **Virtual Intern — AI & Data Analytics (Green Skills)** · *AICTE, Shell India & Edunet Foundation (Apr 2025)*
 - **Data Analytics Job Simulation** · *Deloitte Australia via Forage (Mar 2025)*
 
 ---
